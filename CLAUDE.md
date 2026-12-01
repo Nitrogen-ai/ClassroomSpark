@@ -53,4 +53,4 @@
   - KI = Prompts × 0,3 (+ lange Prompts × 2,5, Bilder × 1,35) Wh; Wasser ≈ Wh × 1 mL.
   - Nach Änderungen an einer Datei ihren Eintrag neu messen.
 - `kiprep` hat noch keinen Eintrag.
-- Ordner `tablet` (Workshop Tabletklasse): `tabletws` + `tabletcoach` zeigen auf tools/, ECO dort aus lokaler gzip-Größe geschätzt, nach Deploy mit curl nachmessen.
+- Ordner `tablet` (Workshop Tabletklasse): `tabletws` + `tabletcoach` zeigen auf tools/, ECO am 01.12. per curl gemessen (0,168 MB bzw. 0,324 MB).
